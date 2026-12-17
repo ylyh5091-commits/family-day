@@ -1,0 +1,16 @@
+{
+  "name": "오늘도 행복한 우리가족",
+  "short_name": "우리 가족",
+  "description": "아이도 엄마도 아빠도 기분 좋은 하루",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF5F7",
+  "theme_color": "#FF8FAB",
+  "lang": "ko",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
